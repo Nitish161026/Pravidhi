@@ -1,0 +1,212 @@
+/* Main Page */
+.users-page {
+  min-height: 100vh;
+  background: #000;
+  padding: 30px;
+  color: #ffd700;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header Section */
+.users-header {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.users-header h1 {/* ===== GLOBAL PAGE STYLES ===== */
+.users-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #000; /* pure black */
+  color: #ffd700; /* gold */
+  font-family: "Poppins", sans-serif;
+}
+
+.users-title {
+  font-size: 40px;
+  text-align: center;
+  color: #ffd700;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* ===== CARDS GRID ===== */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
+
+/* ===== USER CARD ===== */
+.user-card {
+  background: rgba(255, 255, 255, 0.05); /* glass effect */
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  transition: 0.3s ease-in-out;
+}
+
+.user-card:hover {
+  transform: translateY(-8px);
+  border-color: #ffd700;
+  box-shadow: 0px 0px 18px rgba(255, 215, 0, 0.4);
+}
+
+.user-card h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #ffd700;
+}
+
+.user-card p {
+  font-size: 14px;
+  color: #dcdcdc;
+  margin: 5px 0;
+}
+
+.joined-date {
+  color: #ffef9c;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+/* ===== REMOVE BUTTON ===== */
+.remove-btn {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid #ff4444;
+  color: #ff4444;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #ff4444;
+  color: #000;
+  border-color: #ff0000;
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.6);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .users-title {
+    font-size: 28px;
+  }
+
+  .user-card {
+    padding: 18px;
+  }
+}
+
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Search Box */
+.search-box {
+  width: 100%;
+  max-width: 350px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 18px;
+  background: #1a1a1a;
+  border: 1px solid #ffd70080;
+  border-radius: 12px;
+  color: #ffd700;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box input::placeholder {
+  color: #c4a83d;
+}
+
+/* Grid Layout */
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* User Card */
+.user-card {
+  background: #1b1b1b;
+  border: 1px solid #ffd70040;
+  padding: 20px;
+  border-radius: 16px;
+  transition: 0.3s;
+  box-shadow: 0px 0px 10px #000;
+}
+
+.user-card:hover {
+  transform: scale(1.03);
+  border-color: #ffd700;
+}
+
+/* Text */
+.user-card h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.user-card p {
+  font-size: 15px;
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+
+/* View Button */
+.view-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #ffd700;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.view-btn:hover {
+  background: #e6c200;
+}
+/* REMOVE BUTTON — PREMIUM RED DANGER STYLE */
+.remove-btn {
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #ff4d4d, #cc0000);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.4);
+}
+
+.remove-btn:hover {
+  transform: scale(1.06);
+  background: linear-gradient(135deg, #ff1a1a, #990000);
+  box-shadow: 0 0 18px rgba(255, 30, 30, 0.7);
+}
+
+.remove-btn:active {
+  transform: scale(0.97);
+  background: linear-gradient(135deg, #cc0000, #660000);
+}

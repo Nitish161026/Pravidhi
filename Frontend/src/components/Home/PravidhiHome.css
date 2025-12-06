@@ -1,0 +1,394 @@
+/* Color Variables */
+/* Defining variables on a high-level selector like body or :root is best practice */
+:root {
+  --color-dark-bg: #1a1a1a;
+  --color-card-bg: #2a2a2a;
+  --color-text-light: #f0f0f0;
+  --color-accent-gold: #c39d63; /* Subtle, sophisticated gold accent */
+  --color-text-dim: #999999;
+  --font-family-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Base Styles */
+/* Use a wrapper class like 'app-body' instead of styling the 'body' tag directly for better component encapsulation */
+.app-body {
+  background-color: var(--color-dark-bg);
+  color: var(--color-text-light);
+  font-family: var(--font-family-sans);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--color-accent-gold);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+a:hover {
+  color: #e0b479; /* Lighter gold on hover */
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #2a2a2a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #000; /* black background */
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #ffd700; /* gold color */
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  color: #ffd700; /* gold icon */
+  width: 26px;
+  height: 26px;
+}
+
+.navbar nav a {
+  margin-left: 25px;
+  color: #f0f0f0; /* white text */
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+  color: #c39d63; /* gold on hover */
+}
+
+/* 2. Slogan/Motive Section Styling */
+.motive-section {
+  text-align: center;
+  padding: 80px 20px;
+  margin-bottom: 40px;
+}
+
+.motive-section h2 {
+  font-size: clamp(1.8em, 4vw, 2.5em);
+  margin-bottom: 10px;
+  color: var(--color-text-light);
+}
+
+.motive-section p {
+  font-size: 1.1em;
+  color: var(--color-text-dim);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 3. Recipe Cards Section Styling */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.recipe-card {
+  background-color: var(--color-card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  padding-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(195, 157, 99, 0.2);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid var(--color-dark-bg);
+}
+
+.recipe-card h3 {
+  font-size: 1.5em;
+  margin: 15px 0 5px;
+}
+
+.recipe-card p {
+  color: var(--color-text-dim);
+  margin-bottom: 20px;
+}
+
+.btn-start {
+  background-color: var(--color-accent-gold);
+  color: var(--color-dark-bg);
+  border: none;
+  padding: 10px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn-start:hover {
+  background-color: #e0b479;
+}
+
+/* 4. Show More Card Styling - Matches recipe card */
+.show-more-card {
+  background: linear-gradient(135deg, var(--color-card-bg) 0%, #333333 100%);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  border: 2px solid var(--color-accent-gold);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  text-decoration: none;
+}
+
+.show-more-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(195, 157, 99, 0.3);
+  background: linear-gradient(
+    135deg,
+    #333333 0%,
+    var(--color-accent-gold) 100%
+  );
+}
+
+.show-more-content {
+  text-align: center;
+}
+
+.show-more-content h3 {
+  font-size: 1.8em;
+  margin-bottom: 15px;
+  color: var(--color-accent-gold);
+  transition: color 0.3s;
+}
+
+.show-more-card:hover .show-more-content h3 {
+  color: var(--color-dark-bg);
+}
+
+.show-more-content p {
+  color: var(--color-text-dim);
+  margin-bottom: 20px;
+  font-size: 1em;
+  transition: color 0.3s;
+}
+
+.show-more-card:hover .show-more-content p {
+  color: var(--color-dark-bg);
+}
+
+.show-more-content .arrow {
+  font-size: 2em;
+  color: var(--color-accent-gold);
+  font-weight: bold;
+  display: inline-block;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.show-more-card:hover .show-more-content .arrow {
+  transform: translateX(10px);
+  color: var(--color-dark-bg);
+}
+
+/* Remove old show-more-btn styles */
+.show-more-btn {
+  display: block;
+  width: 250px;
+  padding: 15px;
+  margin: 40px auto 80px auto;
+  text-align: center;
+  font-size: 1.1em;
+  font-weight: bold;
+  border: 2px solid var(--color-accent-gold);
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.show-more-btn:hover {
+  background-color: var(--color-accent-gold);
+  color: var(--color-dark-bg);
+}
+
+/* 5. Footer Styling */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #111111;
+  border-top: 1px solid var(--color-card-bg);
+  color: var(--color-text-dim);
+  font-size: 0.9em;
+}
+
+.footer a {
+  color: var(--color-text-dim);
+  text-decoration: underline;
+}
+.footer a:hover {
+  color: var(--color-text-light);
+}
+
+/* Media Queries for better mobile/tablet display */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+  .navbar nav {
+    margin-top: 10px;
+  }
+  .navbar nav a {
+    margin: 0 10px;
+    font-size: 0.9em;
+  }
+  .motive-section {
+    padding: 40px 10px;
+  }
+  .recipe-grid {
+    grid-template-columns: 1fr;
+  }
+  .show-more-btn {
+    width: 80%;
+  }
+}
+/* ===== Modal Styling ===== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal {
+  background: #1f1f1f;
+  border: 2px solid var(--color-accent-gold);
+  border-radius: 15px;
+  padding: 30px 40px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  color: var(--color-text-light);
+  position: relative;
+  animation: popUp 0.3s ease-in-out;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.modal h2 {
+  color: var(--color-accent-gold);
+  margin-bottom: 10px;
+}
+
+.modal p {
+  color: var(--color-text-dim);
+  margin-bottom: 25px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.modal-btn {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modal-btn.login {
+  background-color: var(--color-accent-gold);
+  color: var(--color-dark-bg);
+}
+
+.modal-btn.login:hover {
+  background-color: #e0b479;
+}
+
+.modal-btn.register {
+  background-color: transparent;
+  border: 2px solid var(--color-accent-gold);
+  color: var(--color-accent-gold);
+}
+
+.modal-btn.register:hover {
+  background-color: var(--color-accent-gold);
+  color: var(--color-dark-bg);
+}
+
+.modal-close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 1.4em;
+  color: var(--color-text-light);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.modal-close:hover {
+  color: var(--color-accent-gold);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+@keyframes popUp {
+  from { transform: scale(0.8); opacity: 0; } 
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ===== Navbar Logout Button ===== */
+.logout-btn {
+  margin-left: 25px;
+  padding: 8px 16px;
+  background-color: transparent;
+  border: 2px solid var(--color-accent-gold);
+  color: var(--color-accent-gold);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: var(--color-accent-gold);
+  color: var(--color-dark-bg);
+}
+

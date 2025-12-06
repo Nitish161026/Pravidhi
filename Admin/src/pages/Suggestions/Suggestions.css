@@ -1,0 +1,192 @@
+:root {
+  --gold: #ffd700;
+  --black: #0b0b0b;
+  --dark-gray: #1a1a1a;
+  --text-light: #f5f5f5;
+}
+
+body {
+  background-color: var(--black);
+  color: var(--text-light);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page Container */
+.suggestions-page {
+  padding: 20px;
+  min-height: 100vh;
+  background: var(--black);
+}
+
+/* Heading */
+.suggestions-heading {
+  color: var(--gold);
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+/* Loader & Empty States */
+.loading,
+.no-data {
+  text-align: center;
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-top: 50px;
+}
+
+/* Grid Layout */
+.suggestions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.suggestion-card {
+  background: var(--dark-gray);
+  border: 1px solid rgba(255, 215, 0, 0.4);
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.suggestion-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.3);
+}
+
+/* Title & Text */
+.suggestion-card h2 {
+  color: var(--gold);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.suggestion-card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Meta Info */
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.category {
+  font-size: 0.85rem;
+  color: var(--gold);
+  background-color: rgba(255, 215, 0, 0.15);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.priority {
+  font-size: 0.85rem;
+  text-transform: capitalize;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.priority.low { color: #aaffaa; }
+.priority.medium { color: #ffd700; }
+.priority.high { color: #ff8800; }
+.priority.urgent { color: #ff4444; }
+
+/* User Info */
+.user-info {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.user-info .email {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+/* Attachments */
+.attachments {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.attachments > p {
+  margin-bottom: 10px;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.attachments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.attachment-item {
+  background: rgba(255, 215, 0, 0.05);
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.attachment-preview {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.attachment-link {
+  display: inline-block;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.3s ease;
+  word-break: break-all;
+}
+
+.attachment-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Delete Button */
+.delete-btn {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #ff4444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+  transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .suggestions-heading {
+    font-size: 1.5rem;
+  }
+
+  .suggestion-card {
+    padding: 15px;
+  }
+}

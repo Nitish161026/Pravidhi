@@ -1,0 +1,208 @@
+/* =======================
+   Navbar
+======================= */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 45px;
+  background: rgba(0, 0, 0, 0.95);
+  border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.8em;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.logo-text {
+  text-decoration: none;
+  color: var(--gold);
+}
+
+.logo-icon {
+  color: var(--gold);
+  width: 26px;
+  height: 26px;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar nav a {
+  color: #f0f0f0;
+  font-weight: 500;
+  transition: color 0.3s;
+  text-decoration: none;
+}
+
+.navbar nav a:hover {
+  color: var(--gold);
+}
+.features-page {
+  background: #000;
+  color: #ffd700;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.features-hero {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  background: url('/images/features-bg.jpg') center/cover no-repeat;
+}
+
+.features-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-content .highlight {
+  color: #ffde59;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+  color: #ddd;
+}
+
+/* Features Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 30px;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 20px;
+  padding: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #ffd700;
+  margin-bottom: 15px;
+}
+
+/* Suggestion Section */
+.suggestion-section {
+  text-align: center;
+  padding: 60px 10%;
+  background: linear-gradient(to bottom, #000, #1a1a1a);
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.suggestion-section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.suggestion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 30px auto 0;
+}
+
+.suggestion-form input,
+.suggestion-form textarea {
+  padding: 12px 15px;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 1rem;
+  resize: none;
+}
+
+.suggestion-form button {
+  background: #ffd700;
+  color: #000;
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.suggestion-form button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.response-message {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #ffde59;
+}
+
+/* Footer */
+.features-footer {
+  text-align: center;
+  padding: 30px 10px;
+  border-top: 1px solid rgba(255, 215, 0, 0.2);
+  color: #ccc;
+  font-size: 0.9rem;
+}
+.open-suggestion-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.open-suggestion-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(118, 75, 162, 0.4);
+}
+
